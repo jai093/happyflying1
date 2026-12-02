@@ -59,11 +59,8 @@ export default async function BangaloreTravelAgencyPage() {
 
   const neighborhoods = [
     { name: 'Koramangala (Headquarters)', tag: 'Flagship Office on 80 Feet Road' },
-    { name: 'Indiranagar & Domlur', tag: 'Doorstep & Virtual Consultations' },
-    { name: 'HSR Layout & Bellandur', tag: 'Fast Booking & Tech Professional Specials' },
-    { name: 'Whitefield & Marathahalli', tag: 'Corporate & Family Getaways' },
-    { name: 'Jayanagar & JP Nagar', tag: 'South Bangalore Resident Support' },
-    { name: 'Malleshwaram & Rajajinagar', tag: 'North/Central Bangalore Pickups' },
+    { name: 'Chennai', tag: 'No 09, Krishna Bhai Road, Habibullah Road,T.Nagar, Chennai Tamilnadu - 600017 India', contact: '📧 antony.raj@happyflyingtravels.com | 📞 +91 9940455536' }
+
   ]
 
   const faqs = [
