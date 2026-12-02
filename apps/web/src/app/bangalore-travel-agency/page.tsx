@@ -58,7 +58,7 @@ export default async function BangaloreTravelAgencyPage() {
   const whatsapp = settings.whatsapp || '919900113691'
 
   const neighborhoods = [
-    { name: 'Koramangala (Headquarters)', tag: 'Flagship Office on 80 Feet Road' },
+    { name: 'Koramangala (Headquarters)', tag: 'No 145, 3rd Floor, 80 Feet Road KHB Colony, 5th Block, Koramangala, Bangalore, Karnataka 560034' },
     { name: 'Chennai', tag: 'No 09, Krishna Bhai Road, Habibullah Road,T.Nagar, Chennai Tamilnadu - 600017 India', contact: '📧 antony.raj@happyflyingtravels.com | 📞 +91 9940455536' }
 
   ]
